@@ -1,23 +1,11 @@
 {
   "schemaVersion": 1,
   "channel": "hong-fixed",
-  "status": "ready",
+  "status": "building",
   "flavor": "tv",
   "packageName": "io.github.jackotom.hongguo.android.tv",
-  "versionCode": 158,
-  "versionName": "1.13.32",
+  "versionCode": 159,
+  "versionName": "1.13.33",
   "upstreamVersion": "v0.13.26",
-  "publishedAt": "2026-12-07T16:10:41.792735+00:00",
-  "minSdk": 26,
-  "notes": "本專案已完成編譯與永久簽名驗證。上游 v0.13.26。",
-  "abis": {
-    "armeabi-v7a": {
-      "apkUrl": "https://github.com/xoman9/oktv/releases/download/hongguo-v1.13.32/Hongguo-1.13.32-tv-release-fixed-armeabi-v7a.apk",
-      "size": 19229720,
-      "sha256": "c5f89da3c186739d4fdbc8147e26758b4368d7f60c4ef7054f431986f96c572e"
-    }
-  },
-  "apkUrl": "https://github.com/xoman9/oktv/releases/download/hongguo-v1.13.32/Hongguo-1.13.32-tv-release-fixed-armeabi-v7a.apk",
-  "size": 19229720,
-  "sha256": "c5f89da3c186739d4fdbc8147e26758b4368d7f60c4ef7054f431986f96c572e"
+  "publishedAt": "2026-12-07T21:20:37.789900+00:00"
 }

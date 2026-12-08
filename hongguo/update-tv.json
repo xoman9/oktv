@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
   "channel": "hong-fixed",
-  "status": "building",
+  "status": "failed",
   "flavor": "tv",
   "packageName": "io.github.jackotom.hongguo.android.tv",
   "versionCode": 160,
   "versionName": "1.13.34",
   "upstreamVersion": "v0.13.27",
-  "publishedAt": "2026-12-08T19:57:24.900884+00:00"
+  "publishedAt": "2026-12-08T19:57:32.680979+00:00"
 }

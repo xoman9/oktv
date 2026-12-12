@@ -1,23 +1,11 @@
 {
   "schemaVersion": 1,
   "channel": "hong-fixed",
-  "status": "ready",
+  "status": "building",
   "flavor": "phone",
   "packageName": "io.github.jackotom.hongguo.android",
-  "versionCode": 166,
-  "versionName": "1.13.40",
+  "versionCode": 167,
+  "versionName": "1.13.41",
   "upstreamVersion": "v0.13.30",
-  "publishedAt": "2026-12-12T22:33:43.466275+00:00",
-  "minSdk": 26,
-  "notes": "本專案已完成編譯與永久簽名驗證。上游 v0.13.30。",
-  "abis": {
-    "arm64-v8a": {
-      "apkUrl": "https://github.com/xoman9/oktv/releases/download/hongguo-v1.13.40/Hongguo-1.13.40-phone-release-fixed-arm64-v8a.apk",
-      "size": 19610169,
-      "sha256": "ebf490f7da8c7b489c4879c21817a9964f10765411ad89fe0989c02cc5167e63"
-    }
-  },
-  "apkUrl": "https://github.com/xoman9/oktv/releases/download/hongguo-v1.13.40/Hongguo-1.13.40-phone-release-fixed-arm64-v8a.apk",
-  "size": 19610169,
-  "sha256": "ebf490f7da8c7b489c4879c21817a9964f10765411ad89fe0989c02cc5167e63"
+  "publishedAt": "2026-12-12T23:13:54.595333+00:00"
 }

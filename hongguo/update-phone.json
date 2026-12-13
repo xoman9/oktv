@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
   "channel": "hong-fixed",
-  "status": "failed",
+  "status": "building",
   "flavor": "phone",
   "packageName": "io.github.jackotom.hongguo.android",
   "versionCode": 169,
   "versionName": "1.13.43",
   "upstreamVersion": "v0.13.30",
-  "publishedAt": "2026-12-13T23:30:56.220325+00:00"
+  "publishedAt": "2026-12-13T23:31:33.106365+00:00"
 }

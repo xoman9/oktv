@@ -1,25 +1,25 @@
 {
   "available": true,
-  "version": "2.5.81+280",
-  "url": "https://github.com/xoman9/oktv/releases/tag/fishguo-v2.5.81-280",
+  "version": "2.5.82+281",
+  "url": "https://github.com/xoman9/oktv/releases/tag/fishguo-v2.5.82-281",
   "assets": {
-    "guoapp-2.5.81+280-arm64-v8a.apk": {
-      "size": 67575453,
-      "sha256": "ab2ec26d7debd5ecde398db3481849467573a60e2c1d1602cb87250e60770835"
+    "guoapp-2.5.82+281-arm64-v8a.apk": {
+      "size": 67575290,
+      "sha256": "7a181c611f071b4501d68cbc0bae25e5d484d94ddc1477547b6c73039945e180"
     },
-    "guoapp-tv-2.5.81+280-armeabi-v7a.apk": {
-      "size": 74908158,
-      "sha256": "2afa973b14b7803c7b3bd0fd30b9aa6ba12106502da817346102036b812556ee"
+    "guoapp-tv-2.5.82+281-armeabi-v7a.apk": {
+      "size": 74908072,
+      "sha256": "03ff1c3c1d5cde64040ef9c714e4ce8239347ac7b1c08af360fdaf0df396bb68"
     }
   },
-  "publishedAt": "2027-01-01T05:30:57Z",
+  "publishedAt": "2027-01-01T06:30:23Z",
   "notes": [
-    "Fishguo 2.5.81+280",
+    "Fishguo 2.5.82+281",
     "",
     "手機 v8a / TV v7a",
     "",
     "",
-    "- TV v7a：播放工具列彈幕右側新增單集循環播放，開啟時重播本集；關閉後恢復原本自動接集設定。",
+    "- 同步上游更新：fix: 红果同步步骤补 GH_TOKEN，防匿名 API 限流 403",
     ""
   ]
 }

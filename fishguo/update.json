@@ -1,26 +1,25 @@
 {
   "available": true,
-  "version": "2.5.80+279",
-  "url": "https://github.com/xoman9/oktv/releases/tag/fishguo-v2.5.80-279",
+  "version": "2.5.81+280",
+  "url": "https://github.com/xoman9/oktv/releases/tag/fishguo-v2.5.81-280",
   "assets": {
-    "guoapp-2.5.80+279-arm64-v8a.apk": {
-      "size": 67575540,
-      "sha256": "328a256f90f64c969dea39af304e061f297b3c5d01bf50150b1e77c27a0640f1"
+    "guoapp-2.5.81+280-arm64-v8a.apk": {
+      "size": 67575453,
+      "sha256": "ab2ec26d7debd5ecde398db3481849467573a60e2c1d1602cb87250e60770835"
     },
-    "guoapp-tv-2.5.80+279-armeabi-v7a.apk": {
-      "size": 74906106,
-      "sha256": "9e85279197f5e9b1f4fc98d56ecfb2f36f10c78c14affef365fa2d1142d7f762"
+    "guoapp-tv-2.5.81+280-armeabi-v7a.apk": {
+      "size": 74908158,
+      "sha256": "2afa973b14b7803c7b3bd0fd30b9aa6ba12106502da817346102036b812556ee"
     }
   },
-  "publishedAt": "2027-01-01T00:36:19Z",
+  "publishedAt": "2027-01-01T05:30:57Z",
   "notes": [
-    "Fishguo 2.5.80+279",
+    "Fishguo 2.5.81+280",
     "",
     "手機 v8a / TV v7a",
     "",
     "",
-    "- TV v7a：應用程式名稱改為糖果ATV，詳情及播放中的選集全部連續顯示，不再每 50 集分組。",
-    "- 手機 v8a / TV v7a：修復共用 OKTV 更新檢查的備援與版本／安裝包校驗。",
+    "- TV v7a：播放工具列彈幕右側新增單集循環播放，開啟時重播本集；關閉後恢復原本自動接集設定。",
     ""
   ]
 }

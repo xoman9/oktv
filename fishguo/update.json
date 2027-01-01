@@ -1,20 +1,20 @@
 {
   "available": true,
-  "version": "2.5.83+282",
-  "url": "https://github.com/xoman9/oktv/releases/tag/fishguo-v2.5.83-282",
+  "version": "2.5.84+283",
+  "url": "https://github.com/xoman9/oktv/releases/tag/fishguo-v2.5.84-283",
   "assets": {
-    "guoapp-2.5.83+282-arm64-v8a.apk": {
-      "size": 67585284,
-      "sha256": "00b0396f30633f5ca03ee21dac768725dff4945ea47024eef7d8176f31b64913"
+    "guoapp-2.5.84+283-arm64-v8a.apk": {
+      "size": 67581143,
+      "sha256": "59ffdbf72982a13bbb4677afa2484b5a91671ebbc62fa6773362e18d2cce37e4"
     },
-    "guoapp-tv-2.5.83+282-armeabi-v7a.apk": {
-      "size": 74916373,
-      "sha256": "a7306db9d1d845770f0056127e9cee2c2a0e6d7bc108af4949a69fd850fb9ef1"
+    "guoapp-tv-2.5.84+283-armeabi-v7a.apk": {
+      "size": 74915824,
+      "sha256": "c4457777b68a66b981adeb59680415f174988e3afd32a5954951ac56309727a2"
     }
   },
-  "publishedAt": "2027-01-01T07:15:56Z",
+  "publishedAt": "2027-01-01T07:39:27Z",
   "notes": [
-    "Fishguo 2.5.83+282",
+    "Fishguo 2.5.84+283",
     "",
     "手機 v8a / TV v7a",
     ""

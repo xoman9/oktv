@@ -1,22 +1,25 @@
 {
   "available": true,
-  "version": "2.5.84+283",
-  "url": "https://github.com/xoman9/oktv/releases/tag/fishguo-v2.5.84-283",
+  "version": "2.5.85+284",
+  "url": "https://github.com/xoman9/oktv/releases/tag/fishguo-v2.5.85-284",
   "assets": {
-    "guoapp-2.5.84+283-arm64-v8a.apk": {
-      "size": 67581143,
-      "sha256": "59ffdbf72982a13bbb4677afa2484b5a91671ebbc62fa6773362e18d2cce37e4"
+    "guoapp-2.5.85+284-arm64-v8a.apk": {
+      "size": 67580990,
+      "sha256": "0dbfe19a8cbffe46f448c8496a72446d31c40484fce9e5ec4034a4d5d7a82475"
     },
-    "guoapp-tv-2.5.84+283-armeabi-v7a.apk": {
-      "size": 74915824,
-      "sha256": "c4457777b68a66b981adeb59680415f174988e3afd32a5954951ac56309727a2"
+    "guoapp-tv-2.5.85+284-armeabi-v7a.apk": {
+      "size": 74916584,
+      "sha256": "b5a5a2122cbbcceb510361fe76022d99f76eea4e71e75ce8ab8edf6d639d4f9f"
     }
   },
-  "publishedAt": "2027-01-01T07:39:27Z",
+  "publishedAt": "2027-01-01T08:01:49Z",
   "notes": [
-    "Fishguo 2.5.84+283",
+    "Fishguo 2.5.85+284",
     "",
     "手機 v8a / TV v7a",
+    "",
+    "",
+    "- 同步上游更新：fix: 红果同步适配上游 CRLF 与版本号落后，模块升 1.0.17",
     ""
   ]
 }

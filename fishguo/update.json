@@ -1,25 +1,22 @@
 {
   "available": true,
-  "version": "2.5.82+281",
-  "url": "https://github.com/xoman9/oktv/releases/tag/fishguo-v2.5.82-281",
+  "version": "2.5.83+282",
+  "url": "https://github.com/xoman9/oktv/releases/tag/fishguo-v2.5.83-282",
   "assets": {
-    "guoapp-2.5.82+281-arm64-v8a.apk": {
-      "size": 67575290,
-      "sha256": "7a181c611f071b4501d68cbc0bae25e5d484d94ddc1477547b6c73039945e180"
+    "guoapp-2.5.83+282-arm64-v8a.apk": {
+      "size": 67585284,
+      "sha256": "00b0396f30633f5ca03ee21dac768725dff4945ea47024eef7d8176f31b64913"
     },
-    "guoapp-tv-2.5.82+281-armeabi-v7a.apk": {
-      "size": 74908072,
-      "sha256": "03ff1c3c1d5cde64040ef9c714e4ce8239347ac7b1c08af360fdaf0df396bb68"
+    "guoapp-tv-2.5.83+282-armeabi-v7a.apk": {
+      "size": 74916373,
+      "sha256": "a7306db9d1d845770f0056127e9cee2c2a0e6d7bc108af4949a69fd850fb9ef1"
     }
   },
-  "publishedAt": "2027-01-01T06:30:23Z",
+  "publishedAt": "2027-01-01T07:15:56Z",
   "notes": [
-    "Fishguo 2.5.82+281",
+    "Fishguo 2.5.83+282",
     "",
     "手機 v8a / TV v7a",
-    "",
-    "",
-    "- 同步上游更新：fix: 红果同步步骤补 GH_TOKEN，防匿名 API 限流 403",
     ""
   ]
 }

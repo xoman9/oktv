@@ -1,45 +1,26 @@
 {
   "available": true,
-  "version": "2.5.79+278",
-  "url": "https://github.com/xoman9/oktv/releases/tag/fishguo-v2.5.79-278",
+  "version": "2.5.80+279",
+  "url": "https://github.com/xoman9/oktv/releases/tag/fishguo-v2.5.80-279",
   "assets": {
-    "guoapp-2.5.79+278-arm64-v8a.apk": {
-      "size": 67563225,
-      "sha256": "11248c5e9a0792217803ff492a0d2a33421fe67d7571c883f143913d34fb9978"
+    "guoapp-2.5.80+279-arm64-v8a.apk": {
+      "size": 67575540,
+      "sha256": "328a256f90f64c969dea39af304e061f297b3c5d01bf50150b1e77c27a0640f1"
     },
-    "guoapp-tv-2.5.79+278-armeabi-v7a.apk": {
-      "size": 74894551,
-      "sha256": "0a10f1ff59b6173c4ed4c2118101f2d95d968f60b1b2a3f12b729d78910ce375"
+    "guoapp-tv-2.5.80+279-armeabi-v7a.apk": {
+      "size": 74906106,
+      "sha256": "9e85279197f5e9b1f4fc98d56ecfb2f36f10c78c14affef365fa2d1142d7f762"
     }
   },
-  "publishedAt": "2026-12-26T21:03:07Z",
+  "publishedAt": "2027-01-01T00:36:19Z",
   "notes": [
-    "Fishguo 2.5.79+278",
+    "Fishguo 2.5.80+279",
     "",
     "手機 v8a / TV v7a",
     "",
     "",
-    "- 同步上游更新：docs: sync download page to 2.6.23+317",
-    "- 同步上游更新：docs: sync download page to 2.6.23+317",
-    "- 同步上游更新：docs: sync download page to 2.6.23+317",
-    "- 同步上游更新：docs: sync download page to 2.6.23+317",
-    "- 同步上游更新：317: t4/t1代理IP与并发排队、api_site导入、海报防盗链头",
-    "- 同步上游更新：docs: sync download page to 2.6.22+316",
-    "- 同步上游更新：docs: sync download page to 2.6.22+316",
-    "- 同步上游更新：316: 更新空间预检不足明示清理引导",
-    "- 同步上游更新：316: TV在线升级PackageInstaller会话+状态回调+失败兜底弹窗",
-    "- 同步上游更新：docs: sync download page to 2.6.21+315",
-    "- 同步上游更新：docs: sync download page to 2.6.21+315",
-    "- 同步上游更新：315: wide_window测试适配最小窗720x480",
-    "- 同步上游更新：315: PC去展开钮侧栏固定64+内容左距16+窗口自适应列数+取消提示落盘",
-    "- 同步上游更新：docs: sync download page to 2.6.20+314",
-    "- 同步上游更新：docs: sync download page to 2.6.20+314",
-    "- 同步上游更新：314: 升版2.6.20+314",
-    "- 同步上游更新：314: PC鼠标拖拽滚动+分类更多全部分类+滚轮横滚",
-    "- 同步上游更新：docs: sync download page to 2.6.19+313",
-    "- 同步上游更新：docs: sync download page to 2.6.19+313",
-    "- 同步上游更新：313: BACK防重定时器dispose取消",
-    "",
+    "- TV v7a：應用程式名稱改為糖果ATV，詳情及播放中的選集全部連續顯示，不再每 50 集分組。",
+    "- 手機 v8a / TV v7a：修復共用 OKTV 更新檢查的備援與版本／安裝包校驗。",
     ""
   ]
 }
